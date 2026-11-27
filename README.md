@@ -1,3 +1,3 @@
-# Quantum-XWand
+# Quantum-XWald
 Es un repositorio code abierto para una extensión de Quantum linux X Xfce4/X11
 # Quantum XWald (Beta) es un entorno de escritorio y extensión ultraligera basada en Xfce4 sobre X11, diseñada para Quantum Linux (basada en Arch Linux) como alternativa a Wayfire/Wayland en equipos con hardware antiguo o sin soporte para aceleración gráfica moderna. ​Desarrollado y probado nativamente en un equipo con procesador Intel Pentium T4500 y gráficos integrados con soporte máximo hasta OpenGL 2.1, este proyecto prioriza la fluidez, la estabilidad y el bajo consumo de recursos. Por ello, se eligen herramientas compatibles y ligeras como xfce4-terminal en lugar de terminales o componentes que exijan OpenGL 3.3+ o compositores pesados.
